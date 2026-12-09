@@ -4,7 +4,7 @@ Wordline is a modern, responsive word counter and text analysis application buil
 
 ## Live Demo
 
-**[Launch Wordline](https://roshan-khatiwada.site.je/Word Counter/)**
+**[Launch Wordline](https://roshan-khatiwada.site.je/Word%20Counter/)**
 
 ## Features
 
